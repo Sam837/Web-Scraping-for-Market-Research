@@ -1,5 +1,7 @@
 # Project Title
 `Web-Scraping for Market Research`
+`Owner: Sam `
+
 `This program will prepare and process the raw data from www.tokopedia.com with a keyword "seblak" qith scraping method. The purpose of this program is to find whether or not seblak has the opportunity market value.`
 
 ## Repository Outline
